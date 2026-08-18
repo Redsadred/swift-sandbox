@@ -1,6 +1,2 @@
-print("Hello, World!")
-print("Hello, World!")
-print("Hello, World!")
-print("Hello, World!")
-print("Hello, World!")
-print("Hello, World!")
+var meuNome = "Guilherme"
+print("Olá, \(meuNome)!")
